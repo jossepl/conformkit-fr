@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conformité facturation 2026, Factur-X et URSSAF pour développeur freelance | ConformKit FR</title>
+  <meta name="description" content="Checklist technique 2026 pour développeur indépendant : mentions obligatoires B2B, option paiement des débits, franchise TVA BNC, Factur-X et LCEN/RGPD." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://conformkit-fr.pages.dev/metiers/developpeur-freelance/" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"ConformKit FR — Développeur freelance","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"fr-FR","description":"Checklist technique 2026 pour développeur indépendant : mentions obligatoires B2B, option paiement des débits, franchise TVA BNC, Factur-X et LCEN/RGPD.","url":"https://conformkit-fr.pages.dev/metiers/developpeur-freelance/","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Un développeur en micro-entreprise doit-il déjà fournir du Factur-X XML ?","acceptedAnswer":{"@type":"Answer","text":"La réforme généralise progressivement l'émission électronique structurée selon la taille d'entreprise, tout en rendant la réception et certaines mentions obligatoires (SIREN client, catégorie d'opération) incontournables. Générer un XML EN16931 Minimum dès aujourd'hui fiabilise vos échanges."}},{"@type":"Question","name":"Que facturer en cas de client SaaS basé dans l'Union européenne ?","acceptedAnswer":{"@type":"Answer","text":"En prestation de services B2B intracommunautaire, le principe est l'autoliquidation de la TVA par le client (mention « Autoliquidation — art. 283-2 du CGI »), avec dépôt d'une Déclaration Européenne de Services (DES)."}},{"@type":"Question","name":"Peut-on utiliser ConformKit FR pour vérifier ses factures clients sensibles ?","acceptedAnswer":{"@type":"Answer","text":"Oui : tout s'exécute à 100 % en local dans votre navigateur, sans serveur ni stockage distant des données clients."}}]}]}</script>
+</head>
+<body>
+  <div class="topbar"><strong>100 % local dans votre navigateur — aucune donnée envoyée.</strong> · Mis à jour le 2026-12-19</div>
+  <main class="wrap">
+    <nav aria-label="Fil d'Ariane"><a href="../../">← Retour à l'outil ConformKit FR</a> / <span>Développeur freelance</span></nav>
+    <h1>Conformité facturation 2026, Factur-X et URSSAF pour développeur freelance</h1>
+    <p>Les développeurs indépendants facturent majoritairement en B2B des prestations de services immatérielles soumises à la catégorie BNC et aux nouvelles exigences de facturation électronique (SIREN client, catégorie d&#39;opération, format structuré).</p>
+
+    <div class="warn" role="note">
+      <strong>Avertissement :</strong> Outil technique d&#39;aide à la vérification — ne constitue pas un conseil juridique ou fiscal (Loi du 31/12/1971). Vérifiez toujours les textes en vigueur sur Légifrance et impots.gouv.fr.
+    </div>
+
+    <section class="card">
+      <h2>Obligations clés (Développeur freelance)</h2>
+      <ul>
+        <li>Indiquer clairement la catégorie « Prestation de services » et le SIREN du client professionnel sur chaque facture.</li>
+        <li>Préciser l&#39;option pour le paiement de la taxe d&#39;après les débits le cas échéant ou la mention exacte art. 293 B CGI si en franchise.</li>
+        <li>Faire figurer les pénalités de retard et l&#39;indemnité forfaitaire de 40 € (art. D441-5 Code de commerce) sur toutes les factures B2B.</li>
+        <li>Décrire précisément les livrables (sprint, TJM, périmètre fonctionnel) et la période d&#39;exécution pour éviter les rejets comptables.</li>
+        <li>Documenter la sous-traitance de données (art. 28 RGPD) lorsqu&#39;un accès à une base client de production est accordé.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Pièges fréquents à éviter</h2>
+      <ul>
+        <li>Oublier la numérotation continue lors du passage d&#39;un devis ou d&#39;un outil en ligne à un export Factur-X.</li>
+        <li>Émettre une facture en autoliquidation UE sans vérifier le numéro de TVA intracommunautaire client ni produire la DES mensuelle.</li>
+        <li>Confondre seuil de franchise en base TVA et plafond de chiffre d&#39;affaires micro-entreprise.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Exemple chiffré réaliste (indicatif)</h2>
+      <p>Mission de développement API sur 10 jours à 600 € HT / jour en franchise de TVA (BNC hors CIPAV, sans ACRE)</p>
+      <div class="kpi">
+        <div><span>CA brut encaissé</span><strong>6 000,00 €</strong></div>
+        <div><span>Estimation URSSAF / CFP</span><strong>1 548,00 €</strong></div>
+        <div><span>Reste avant IR / CFE</span><strong>4 452,00 €</strong></div>
+      </div>
+      <p class="note">Inclut estimation indicative CFP (0,2 %) ; hors CFE et impôt sur le revenu.</p>
+    </section>
+
+    <section class="card">
+      <h2>Questions fréquentes — Développeur freelance</h2>
+      <dl class="faq">
+        <dt>Un développeur en micro-entreprise doit-il déjà fournir du Factur-X XML ?</dt><dd>La réforme généralise progressivement l&#39;émission électronique structurée selon la taille d&#39;entreprise, tout en rendant la réception et certaines mentions obligatoires (SIREN client, catégorie d&#39;opération) incontournables. Générer un XML EN16931 Minimum dès aujourd&#39;hui fiabilise vos échanges.</dd>
+        <dt>Que facturer en cas de client SaaS basé dans l&#39;Union européenne ?</dt><dd>En prestation de services B2B intracommunautaire, le principe est l&#39;autoliquidation de la TVA par le client (mention « Autoliquidation — art. 283-2 du CGI »), avec dépôt d&#39;une Déclaration Européenne de Services (DES).</dd>
+        <dt>Peut-on utiliser ConformKit FR pour vérifier ses factures clients sensibles ?</dt><dd>Oui : tout s&#39;exécute à 100 % en local dans votre navigateur, sans serveur ni stockage distant des données clients.</dd>
+      </dl>
+    </section>
+
+    <section class="card">
+      <h2>Vérifier vos documents en local (0 €)</h2>
+      <p>Testez votre facture 2026, générez un XML Factur-X EN16931 Minimum et simulez vos seuils TVA directement dans votre navigateur — sans aucune création de compte.</p>
+      <a class="cta" href="../../">Ouvrir le vérificateur ConformKit FR</a>
+    </section>
+
+    <section class="card">
+      <h2>Autres guides métiers</h2>
+      <div class="links">
+          <a href="../consultant-it/">Consultant IT</a>
+          <a href="../graphiste-designer/">Graphiste / designer</a>
+          <a href="../photographe/">Photographe</a>
+          <a href="../artisan-btp/">Artisan BTP</a>
+      </div>
+    </section>
+
+    <footer>
+      <p><a href="../../mentions-legales/">Mentions légales</a> · <a href="../../confidentialite/">Confidentialité (RGPD)</a> · <a href="../../cgv/">CGV B2B</a></p>
+      <p>100 % local dans votre navigateur — aucune donnée envoyée. · Outil technique d&#39;aide à la vérification — ne constitue pas un conseil juridique ou fiscal (Loi du 31/12/1971). Vérifiez toujours les textes en vigueur sur Légifrance et impots.gouv.fr.</p>
+      <p>Sources : <a href="https://www.legifrance.gouv.fr" target="_blank" rel="noopener noreferrer">Légifrance</a> · <a href="https://www.impots.gouv.fr" target="_blank" rel="noopener noreferrer">impots.gouv.fr</a> · <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">CNIL</a></p>
+    </footer>
+  </main>
+</body>
+</html>

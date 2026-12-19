@@ -1,0 +1,33 @@
+{
+  "invoiceNumber": "X",
+  "issueDate": "2026-12-19",
+  "dueDate": "2026-12-01",
+  "currency": "EUR",
+  "clientType": "b2b",
+  "operationType": "services",
+  "tvaRegime": "franchise_293b",
+  "tvaMention": "TVA incluse",
+  "recoveryFeeMentioned": false,
+  "seller": {
+    "name": "Vendeur Test",
+    "address": "",
+    "postalCode": "75001",
+    "city": "Paris",
+    "countryCode": "FR"
+  },
+  "buyer": {
+    "name": "Client Sans SIREN",
+    "address": "1 rue Exemple",
+    "postalCode": "75002",
+    "city": "Paris",
+    "countryCode": "FR"
+  },
+  "lines": [
+    {
+      "description": "Prestation test",
+      "quantity": 1,
+      "unitPriceHt": 500,
+      "vatRate": 20
+    }
+  ]
+}

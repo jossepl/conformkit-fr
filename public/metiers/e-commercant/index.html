@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conformité boutique en ligne 2026 : factures, LCEN, cookies CNIL et CGV | ConformKit FR</title>
+  <meta name="description" content="Audit pratique pour e-commerçant français : mentions factures vente de biens BIC, frais Stripe Checkout, droit de rétractation 14 jours et médiation B2C." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://conformkit-fr.pages.dev/metiers/e-commercant/" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"ConformKit FR — E-commerçant","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"fr-FR","description":"Audit pratique pour e-commerçant français : mentions factures vente de biens BIC, frais Stripe Checkout, droit de rétractation 14 jours et médiation B2C.","url":"https://conformkit-fr.pages.dev/metiers/e-commercant/","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Sur quel montant l'URSSAF est-elle calculée quand j'utilise Stripe ?","acceptedAnswer":{"@type":"Answer","text":"En micro-entreprise, vous devez déclarer le montant brut encaissé auprès du client final, sans déduire les commissions Stripe ou frais de port."}},{"@type":"Question","name":"Quand un e-commerçant français doit-il facturer la TVA ?","acceptedAnswer":{"@type":"Answer","text":"Dès dépassement du seuil de franchise en base applicable à la vente de marchandises (vérifiez la Loi de Finances en vigueur) ou dès le 1er euro si vous renoncez volontairement à la franchise."}},{"@type":"Question","name":"Un bouton « Tout refuser » est-il obligatoire sur le bandeau cookies ?","acceptedAnswer":{"@type":"Answer","text":"Selon les lignes directrices de la CNIL, refuser les traceurs doit être aussi simple que les accepter : un bouton « Tout refuser » au même niveau visuel est fortement recommandé pour éviter toute sanction."}}]}]}</script>
+</head>
+<body>
+  <div class="topbar"><strong>100 % local dans votre navigateur — aucune donnée envoyée.</strong> · Mis à jour le 2026-12-19</div>
+  <main class="wrap">
+    <nav aria-label="Fil d'Ariane"><a href="../../">← Retour à l'outil ConformKit FR</a> / <span>E-commerçant</span></nav>
+    <h1>Conformité boutique en ligne 2026 : factures, LCEN, cookies CNIL et CGV</h1>
+    <p>L&#39;e-commerçant cumule obligations de facturation (livraison de biens, TVA par pays), transparence e-commerce (CGV, rétractation 14 jours, médiation) et conformité traceurs publicitaires (bandeau cookies CNIL à refus aussi simple que l&#39;acceptation).</p>
+
+    <div class="warn" role="note">
+      <strong>Avertissement :</strong> Outil technique d&#39;aide à la vérification — ne constitue pas un conseil juridique ou fiscal (Loi du 31/12/1971). Vérifiez toujours les textes en vigueur sur Légifrance et impots.gouv.fr.
+    </div>
+
+    <section class="card">
+      <h2>Obligations clés (E-commerçant)</h2>
+      <ul>
+        <li>Préciser la catégorie « Livraison de biens » et l&#39;adresse de livraison si différente de l&#39;adresse de facturation.</li>
+        <li>Afficher des CGV accessibles avant validation du panier avec délai de rétractation légal de 14 jours (art. L221-18) et modalités de retour.</li>
+        <li>Intégrer les garanties légales de conformité (2 ans) et des vices cachés dans les CGV destinées aux consommateurs.</li>
+        <li>Configurer un bandeau cookies conforme CNIL dès qu&#39;un pixel publicitaire (Meta, Google Ads, TikTok) ou analytics non exempté est chargé.</li>
+        <li>Suivre les seuils de ventes à distance intracommunautaires (guichet unique OSS au-delà de 10 000 € HT annuels UE).</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Pièges fréquents à éviter</h2>
+      <ul>
+        <li>Calculer ses cotisations URSSAF sur le net versé par Stripe au lieu du montant brut payé par le client.</li>
+        <li>Pré-cocher des cases ou rendre le bouton « Refuser les cookies » moins visible que « Tout accepter ».</li>
+        <li>Omettre la médiation de la consommation B2C (art. L612-1), régulièrement contrôlée par la DGCCRF.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Exemple chiffré réaliste (indicatif)</h2>
+      <p>100 commandes à 45 € encaissées via Stripe EEA (4 500 € CA brut, micro-BIC achat/revente, franchise TVA)</p>
+      <div class="kpi">
+        <div><span>CA brut encaissé</span><strong>4 500,00 €</strong></div>
+        <div><span>Estimation URSSAF / CFP</span><strong>558,00 €</strong></div>
+        <div><span>Reste avant IR / CFE</span><strong>3 849,50 €</strong></div>
+      </div>
+      <p class="note">Inclut frais Stripe indicatifs (~92,50 € sur 100 tx) + URSSAF/CFP (~12,4 % calculés sur le CA brut encaissé).</p>
+    </section>
+
+    <section class="card">
+      <h2>Questions fréquentes — E-commerçant</h2>
+      <dl class="faq">
+        <dt>Sur quel montant l&#39;URSSAF est-elle calculée quand j&#39;utilise Stripe ?</dt><dd>En micro-entreprise, vous devez déclarer le montant brut encaissé auprès du client final, sans déduire les commissions Stripe ou frais de port.</dd>
+        <dt>Quand un e-commerçant français doit-il facturer la TVA ?</dt><dd>Dès dépassement du seuil de franchise en base applicable à la vente de marchandises (vérifiez la Loi de Finances en vigueur) ou dès le 1er euro si vous renoncez volontairement à la franchise.</dd>
+        <dt>Un bouton « Tout refuser » est-il obligatoire sur le bandeau cookies ?</dt><dd>Selon les lignes directrices de la CNIL, refuser les traceurs doit être aussi simple que les accepter : un bouton « Tout refuser » au même niveau visuel est fortement recommandé pour éviter toute sanction.</dd>
+      </dl>
+    </section>
+
+    <section class="card">
+      <h2>Vérifier vos documents en local (0 €)</h2>
+      <p>Testez votre facture 2026, générez un XML Factur-X EN16931 Minimum et simulez vos seuils TVA directement dans votre navigateur — sans aucune création de compte.</p>
+      <a class="cta" href="../../">Ouvrir le vérificateur ConformKit FR</a>
+    </section>
+
+    <section class="card">
+      <h2>Autres guides métiers</h2>
+      <div class="links">
+          <a href="../developpeur-freelance/">Développeur freelance</a>
+          <a href="../consultant-it/">Consultant IT</a>
+          <a href="../graphiste-designer/">Graphiste / designer</a>
+          <a href="../photographe/">Photographe</a>
+      </div>
+    </section>
+
+    <footer>
+      <p><a href="../../mentions-legales/">Mentions légales</a> · <a href="../../confidentialite/">Confidentialité (RGPD)</a> · <a href="../../cgv/">CGV B2B</a></p>
+      <p>100 % local dans votre navigateur — aucune donnée envoyée. · Outil technique d&#39;aide à la vérification — ne constitue pas un conseil juridique ou fiscal (Loi du 31/12/1971). Vérifiez toujours les textes en vigueur sur Légifrance et impots.gouv.fr.</p>
+      <p>Sources : <a href="https://www.legifrance.gouv.fr" target="_blank" rel="noopener noreferrer">Légifrance</a> · <a href="https://www.impots.gouv.fr" target="_blank" rel="noopener noreferrer">impots.gouv.fr</a> · <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">CNIL</a></p>
+    </footer>
+  </main>
+</body>
+</html>

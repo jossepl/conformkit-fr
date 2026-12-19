@@ -1,0 +1,28 @@
+{
+  "name": "conformkit-fr",
+  "version": "1.0.0",
+  "description": "Suite locale de vérification de conformité facturation 2026, Factur-X EN16931 Minimum, audit site LCEN/RGPD et simulateur micro-entreprise France.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "validate": "node scripts/validate-rules.mjs",
+    "pseo": "node scripts/generate-pseo.mjs",
+    "legal": "node scripts/generate-legal.mjs",
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run validate && npm run pseo && npm run legal && vite build",
+    "preview": "vite preview",
+    "audit:sample": "node scripts/audit-cli.mjs --sample --format md",
+    "audit:report:sample": "node scripts/generate-audit-report.mjs --sample",
+    "pack:pro": "node scripts/build-pack-pro.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "invoiceNumber": "FAC-2026-0001",
+  "issueDate": "2026-12-19",
+  "dueDate": "2027-01-18",
+  "serviceDate": "2026-12-15",
+  "currency": "EUR",
+  "clientType": "b2b",
+  "operationType": "services",
+  "tvaRegime": "franchise_293b",
+  "tvaMention": "TVA non applicable, art. 293 B du CGI",
+  "paymentMethod": "Virement bancaire",
+  "paymentTermsText": "Paiement par virement sous 30 jours à réception",
+  "latePenaltyText": "Pénalités de retard : taux BCE + 10 points (minimum 3x le taux d'intérêt légal)",
+  "recoveryFeeMentioned": true,
+  "deliveryAddressDifferent": false,
+  "purchaseOrderRef": "BC-2026-42",
+  "seller": {
+    "name": "Atelier Exemple EI",
+    "address": "12 rue des Lilas",
+    "postalCode": "69003",
+    "city": "Lyon",
+    "countryCode": "FR",
+    "siret": "55210055400013",
+    "siren": "552100554"
+  },
+  "buyer": {
+    "name": "Société Client SAS",
+    "address": "45 avenue de la République",
+    "postalCode": "75011",
+    "city": "Paris",
+    "countryCode": "FR",
+    "siren": "732829320"
+  },
+  "lines": [
+    {
+      "description": "Développement API REST et documentation technique",
+      "quantity": 3,
+      "unitPriceHt": 600,
+      "vatRate": 0,
+      "unitCode": "DAY"
+    }
+  ],
+  "declaredTotalHt": 1800,
+  "declaredTotalTva": 0,
+  "declaredTotalTtc": 1800
+}

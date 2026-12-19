@@ -1,0 +1,16 @@
+{
+  "siteUrl": "https://conformkit-fr.pages.dev",
+  "operatorName": "[Champ opérateur obligatoire : Prénom Nom / Entrepreneur individuel (EI)]",
+  "operatorStatus": "Entrepreneur individuel — Micro-entrepreneur (franchise en base de TVA, art. 293 B du CGI)",
+  "siret": "[Champ opérateur obligatoire : SIRET 14 chiffres]",
+  "address": "[Champ opérateur obligatoire : Adresse postale de domiciliation, Code postal, Ville, France]",
+  "email": "[Champ opérateur obligatoire : Adresse e-mail de contact dédiée]",
+  "phone": "[Optionnel : Téléphone professionnel]",
+  "hostName": "Cloudflare Pages (Cloudflare, Inc.)",
+  "hostAddress": "101 Townsend St, San Francisco, CA 94107, États-Unis",
+  "hostUrl": "https://www.cloudflare.com/",
+  "publicationDirector": "[Champ opérateur obligatoire : Prénom Nom du directeur de la publication]",
+  "paymentMethods": "Stripe Payment Links / Checkout (sans abonnement fixe) ou virement SEPA direct sur facture B2B",
+  "scopeMode": "B2B strict (professionnels disposant d'un numéro SIREN/SIRET)",
+  "lastUpdated": "2026-12-19"
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.log
+coverage/
+.DS_Store
+Thumbs.db
+
+# Contenu commercial privé Pack Pro & livrables (ne pas publier dans le dépôt public MIT)
+pack-pro/
+release/
+# Configuration personnelle de l'opérateur & rapports clients
+operator.config.json
+audits-clients/

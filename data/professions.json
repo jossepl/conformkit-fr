@@ -1,0 +1,342 @@
+{
+  "version": "2026.12.1",
+  "lastVerifiedDate": "2026-12-19",
+  "professions": [
+    {
+      "slug": "developpeur-freelance",
+      "name": "Développeur freelance",
+      "headline": "Conformité facturation 2026, Factur-X et URSSAF pour développeur freelance",
+      "metaDescription": "Checklist technique 2026 pour développeur indépendant : mentions obligatoires B2B, option paiement des débits, franchise TVA BNC, Factur-X et LCEN/RGPD.",
+      "categoryId": "liberal_bnc_ssi",
+      "operationType": "services",
+      "summary": "Les développeurs indépendants facturent majoritairement en B2B des prestations de services immatérielles soumises à la catégorie BNC et aux nouvelles exigences de facturation électronique (SIREN client, catégorie d'opération, format structuré).",
+      "obligations": [
+        "Indiquer clairement la catégorie « Prestation de services » et le SIREN du client professionnel sur chaque facture.",
+        "Préciser l'option pour le paiement de la taxe d'après les débits le cas échéant ou la mention exacte art. 293 B CGI si en franchise.",
+        "Faire figurer les pénalités de retard et l'indemnité forfaitaire de 40 € (art. D441-5 Code de commerce) sur toutes les factures B2B.",
+        "Décrire précisément les livrables (sprint, TJM, périmètre fonctionnel) et la période d'exécution pour éviter les rejets comptables.",
+        "Documenter la sous-traitance de données (art. 28 RGPD) lorsqu'un accès à une base client de production est accordé."
+      ],
+      "pitfalls": [
+        "Oublier la numérotation continue lors du passage d'un devis ou d'un outil en ligne à un export Factur-X.",
+        "Émettre une facture en autoliquidation UE sans vérifier le numéro de TVA intracommunautaire client ni produire la DES mensuelle.",
+        "Confondre seuil de franchise en base TVA et plafond de chiffre d'affaires micro-entreprise."
+      ],
+      "example": {
+        "scenario": "Mission de développement API sur 10 jours à 600 € HT / jour en franchise de TVA (BNC hors CIPAV, sans ACRE)",
+        "grossRevenue": 6000,
+        "urssafEstimate": 1548,
+        "netBeforeTax": 4452,
+        "note": "Inclut estimation indicative CFP (0,2 %) ; hors CFE et impôt sur le revenu."
+      },
+      "faqs": [
+        {
+          "question": "Un développeur en micro-entreprise doit-il déjà fournir du Factur-X XML ?",
+          "answer": "La réforme généralise progressivement l'émission électronique structurée selon la taille d'entreprise, tout en rendant la réception et certaines mentions obligatoires (SIREN client, catégorie d'opération) incontournables. Générer un XML EN16931 Minimum dès aujourd'hui fiabilise vos échanges."
+        },
+        {
+          "question": "Que facturer en cas de client SaaS basé dans l'Union européenne ?",
+          "answer": "En prestation de services B2B intracommunautaire, le principe est l'autoliquidation de la TVA par le client (mention « Autoliquidation — art. 283-2 du CGI »), avec dépôt d'une Déclaration Européenne de Services (DES)."
+        },
+        {
+          "question": "Peut-on utiliser ConformKit FR pour vérifier ses factures clients sensibles ?",
+          "answer": "Oui : tout s'exécute à 100 % en local dans votre navigateur, sans serveur ni stockage distant des données clients."
+        }
+      ]
+    },
+    {
+      "slug": "consultant-it",
+      "name": "Consultant IT",
+      "headline": "Vérifier ses factures 2026 et audits RGPD en tant que consultant IT",
+      "metaDescription": "Guide opérationnel pour consultant IT indépendant : mentions légales B2B, frais refacturés, pénalités de retard, seuils TVA et clauses RGPD.",
+      "categoryId": "liberal_bnc_ssi",
+      "operationType": "services",
+      "summary": "Le consultant IT intervient souvent auprès de grands comptes ou ESN via des bons de commande numérotés. Un seul champ manquant (numéro PO, SIREN, indemnité 40 €) bloque le paiement de la facture pendant 30 à 60 jours.",
+      "obligations": [
+        "Mentionner le numéro de bon de commande (PO) ou référence contrat exigé par le service achat du client.",
+        "Séparer clairement honoraires de conseil et débours/frais refacturés (les frais refacturés hors mandat entrent dans le CA imposable).",
+        "Indiquer la date de réalisation de la prestation et l'échéance de paiement (plafond légal 60 jours date de facture ou 45 jours fin de mois).",
+        "Afficher les mentions légales complètes (LCEN) sur votre site vitrine et votre politique de confidentialité pour les formulaires de contact.",
+        "Conserver une archive sécurisée des factures pendant 10 ans (Code de commerce art. L123-22)."
+      ],
+      "pitfalls": [
+        "Refacturer des billets de train ou hôtels en pensant qu'ils sont exclus du calcul des cotisations URSSAF micro-entreprise.",
+        "Dépasser le délai légal de paiement sans mentionner le taux minimum de pénalité (taux BCE + 10 points ou 3x intérêt légal).",
+        "Envoyer des factures modifiées sous le même numéro au lieu d'émettre un avoir puis une nouvelle facture."
+      ],
+      "example": {
+        "scenario": "Forfait d'audit architecture SI facturé 8 500 € HT (BNC hors CIPAV, franchise TVA, versement libératoire activé)",
+        "grossRevenue": 8500,
+        "urssafEstimate": 2380,
+        "netBeforeTax": 6120,
+        "note": "Cotisations sociales (~25,6 %) + CFP (0,2 %) + versement libératoire IR (2,2 %) à titre indicatif."
+      },
+      "faqs": [
+        {
+          "question": "Comment corriger une facture déjà envoyée à une ESN ?",
+          "answer": "En comptabilité française, une facture émise ne se supprime ni ne s'écrase : vous devez émettre un avoir faisant référence au numéro initial, puis éditer une nouvelle facture avec un numéro séquentiel inédit."
+        },
+        {
+          "question": "Les frais de déplacement refacturés comptent-ils dans le seuil TVA ?",
+          "answer": "En micro-entreprise, sauf débours strictement engagés au nom et pour le compte du client avec facture établie au nom du client, les frais refacturés font partie intégrante de votre chiffre d'affaires encaissé."
+        },
+        {
+          "question": "Un site portfolio simple nécessite-t-il un bandeau cookies ?",
+          "answer": "Si vous n'utilisez aucun traceur publicitaire ou analytique soumis au consentement, un bandeau bloquant n'est pas exigé. En revanche, les mentions légales LCEN et l'information RGPD pour le formulaire de contact restent obligatoires."
+        }
+      ]
+    },
+    {
+      "slug": "graphiste-designer",
+      "name": "Graphiste / designer",
+      "headline": "Conformité factures, cession de droits et LCEN pour graphiste / designer",
+      "metaDescription": "Mentions légales de facturation pour graphiste et designer freelance : cession de droits d'auteur, URSSAF, TVA, portfolio web et RGPD.",
+      "categoryId": "liberal_bnc_ssi",
+      "operationType": "services",
+      "summary": "Un graphiste cumule fréquemment prestations techniques (exécution, UI/UX) et cession de droits d'auteur. La clarté de la facturation protège la propriété intellectuelle tout en évitant une requalification fiscale.",
+      "obligations": [
+        "Détailler explicitement la cession de droits (supports, durée, territoire, exclusivité) en distinguant conception et droits cédés.",
+        "Mentionner la mention TVA applicable (art. 293 B CGI en franchise ou taux approprié selon la nature de l'opération).",
+        "Indiquer la catégorie « Prestation de services » et les coordonnées complètes de l'acheteur (SIREN en B2B).",
+        "Préciser les pénalités de retard et l'indemnité forfaitaire de recouvrement de 40 € sur toute facture professionnelle.",
+        "Publier des mentions légales LCEN et les crédits photos/polices sur le portfolio en ligne."
+      ],
+      "pitfalls": [
+        "Céder « tous droits » sans limite de durée ni de support : clause fragile juridiquement au regard du Code de la propriété intellectuelle.",
+        "Facturer des licences de typographies tierces ou banques d'images sans prévoir leur remboursement encadré.",
+        "Publier des captures de projets clients dans son portfolio sans autorisation contractuelle écrite."
+      ],
+      "example": {
+        "scenario": "Identité visuelle complète + kit réseaux sociaux facturée 3 200 € (BNC, franchise TVA, ACRE première année)",
+        "grossRevenue": 3200,
+        "urssafEstimate": 416,
+        "netBeforeTax": 2784,
+        "note": "Taux réduit ACRE indicatif (~12,8 %) + CFP (0,2 %), sous réserve d'éligibilité validée par l'URSSAF."
+      },
+      "faqs": [
+        {
+          "question": "Faut-il une mention spéciale pour la cession de droits sur la facture ?",
+          "answer": "Oui, il est fortement recommandé de rappeler sur la facture (en renvoi au devis signé) la nature des droits cédés, le périmètre géographique, la durée et le montant correspondant afin de prouver le transfert patrimonial."
+        },
+        {
+          "question": "Puis-je facturer des clients particuliers sans indemnité de 40 € ?",
+          "answer": "L'indemnité forfaitaire de recouvrement de 40 € (art. D441-5 Code de commerce) s'applique exclusivement aux relations B2B. En B2C, les pénalités suivent vos CGV et le droit de la consommation."
+        },
+        {
+          "question": "Un graphiste doit-il afficher une médiation de la consommation ?",
+          "answer": "Oui dès lors qu'il conclut des contrats avec des consommateurs particuliers (B2C) : les coordonnées d'un médiateur référencé (art. L612-1) doivent figurer sur le site et dans les CGV."
+        }
+      ]
+    },
+    {
+      "slug": "photographe",
+      "name": "Photographe",
+      "headline": "Facturation 2026, tirages, droits d'image et conformité pour photographe",
+      "metaDescription": "Vérifiez vos factures photo (reportage B2B, mariage B2C, tirages d'art) : catégorie biens/services/mixte, TVA, médiation consommation et RGPD droit à l'image.",
+      "categoryId": "service_bic",
+      "operationType": "mixte",
+      "summary": "L'activité photographique mélange souvent prestation de prise de vue (service), vente de tirages/albums (biens) et autorisations de droit à l'image. La mention « catégorie d'opération mixte » est donc essentielle dès 2026.",
+      "obligations": [
+        "Préciser la catégorie d'opération (services, biens ou mixte) lorsque la facture combine reportage et livraison d'albums physiques.",
+        "Distinguer l'adresse de livraison des tirages si elle diffère de l'adresse de facturation.",
+        "En B2C (mariages, portraits), mentionner le médiateur de la consommation et le droit de rétractation (ou ses exceptions pour biens personnalisés).",
+        "Recueillir une autorisation écrite de droit à l'image avant toute diffusion sur le site portfolio ou les réseaux.",
+        "Conserver la séquence de numérotation unique même si plusieurs activités (reportage + tirages) coexistent."
+      ],
+      "pitfalls": [
+        "Ne pas séparer le taux de TVA ou la nature commerciale lors de la vente de tirages physiques vs prestation.",
+        "Oublier la clause d'exception au droit de rétractation (art. L221-28) pour les tirages photo personnalisés.",
+        "Publier des visages identifiables sans information RGPD ni preuve de consentement."
+      ],
+      "example": {
+        "scenario": "Reportage mariage B2C 1 800 € + album imprimé 400 € (total 2 200 €, prestation artisanale BIC en franchise TVA)",
+        "grossRevenue": 2200,
+        "urssafEstimate": 473,
+        "netBeforeTax": 1727,
+        "note": "Estimation indicative BIC services (21,2 %) + CFP (0,3 %) ; vérifiez votre rattachement exact (micro-BIC vs artiste-auteur)."
+      },
+      "faqs": [
+        {
+          "question": "Comment indiquer une facture comprenant prise de vue et album papier ?",
+          "answer": "Indiquez deux lignes distinctes (une pour la prestation photographique, une pour l'album physique) et sélectionnez la catégorie d'opération « mixte » dans l'outil Factur-X."
+        },
+        {
+          "question": "Le client B2C peut-il se rétracter sur un album photo personnalisé ?",
+          "answer": "L'article L221-28 du Code de la consommation prévoit une exception pour la fourniture de biens confectionnés selon les spécifications du consommateur ou nettement personnalisés, sous réserve d'en informer clairement le client dans les CGV."
+        },
+        {
+          "question": "Mon site de galerie client privée est-il concerné par le RGPD ?",
+          "answer": "Oui : les photographies permettant d'identifier des personnes constituent des données personnelles. Précisez la durée de conservation, l'hébergeur et la procédure d'opposition/suppression."
+        }
+      ]
+    },
+    {
+      "slug": "artisan-btp",
+      "name": "Artisan BTP",
+      "headline": "Mentions obligatoires facture 2026 et assurance décennale pour artisan BTP",
+      "metaDescription": "Checklist facturation BTP : assurance décennale obligatoire, autoliquidation sous-traitance, TVA réduite 10 % / 5,5 %, acomptes et pénalités B2B.",
+      "categoryId": "service_bic",
+      "operationType": "mixte",
+      "summary": "Dans le bâtiment, une facture non conforme expose à des sanctions administratives directes et bloque les remboursements bancaires ou aides publiques (MaPrimeRénov'). L'assurance décennale et la distinction main-d'œuvre / fournitures sont cruciales.",
+      "obligations": [
+        "Mentionner l'assurance professionnelle / décennale obligatoire : nom de l'assureur, numéro de contrat et couverture géographique.",
+        "Séparer clairement la fourniture des matériaux et la main-d'œuvre (opération mixte) avec l'adresse du chantier si différente du domicile fiscal.",
+        "En sous-traitance BTP entre assujettis TVA, appliquer l'autoliquidation (art. 283-2 nonies du CGI) sans facturer de TVA.",
+        "Joindre l'attestation simplifiée TVA lorsqu'un taux réduit (10 % ou 5,5 %) est appliqué à un client particulier.",
+        "Décompter explicitement les acomptes versés avec renvoi au numéro de facture d'acompte initial."
+      ],
+      "pitfalls": [
+        "Oublier la mention de l'assurance décennale sur le devis ou la facture finale.",
+        "Facturer de la TVA à tort sur un chantier en sous-traitance soumis à l'autoliquidation.",
+        "Dépasser le seuil de franchise TVA en milieu de chantier sans ajuster le prix TTC des factures suivantes."
+      ],
+      "example": {
+        "scenario": "Chantier rénovation peinture (fournitures + pose) facturé 4 800 € en micro-BIC artisanal (franchise TVA)",
+        "grossRevenue": 4800,
+        "urssafEstimate": 1032,
+        "netBeforeTax": 3768,
+        "note": "Indicatif BIC services (21,2 %) + CFP (0,3 %). Pour des travaux avec TVA réduite, utilisez le régime réel assujetti."
+      },
+      "faqs": [
+        {
+          "question": "Un artisan BTP doit-il obligatoirement indiquer l'assurance décennale sur ses factures ?",
+          "answer": "Oui : la loi Pinel impose depuis 2014 d'indiquer sur les devis et factures l'assurance professionnelle souscrite, les coordonnées de l'assureur ou garant et la couverture géographique du contrat."
+        },
+        {
+          "question": "Que faire si l'adresse du chantier diffère de l'adresse de facturation du propriétaire ?",
+          "answer": "Depuis le décret n°2022-1299, l'adresse de livraison/exécution des travaux doit impérativement figurer en complément de l'adresse de facturation."
+        },
+        {
+          "question": "Pourquoi surveiller le seuil de franchise TVA de près en BTP ?",
+          "answer": "Parce que le montant des fournitures est souvent intégré au chiffre d'affaires encaissé, ce qui fait franchir rapidement le seuil de franchise des services ou mixtes."
+        }
+      ]
+    },
+    {
+      "slug": "e-commercant",
+      "name": "E-commerçant",
+      "headline": "Conformité boutique en ligne 2026 : factures, LCEN, cookies CNIL et CGV",
+      "metaDescription": "Audit pratique pour e-commerçant français : mentions factures vente de biens BIC, frais Stripe Checkout, droit de rétractation 14 jours et médiation B2C.",
+      "categoryId": "vente_bic",
+      "operationType": "biens",
+      "summary": "L'e-commerçant cumule obligations de facturation (livraison de biens, TVA par pays), transparence e-commerce (CGV, rétractation 14 jours, médiation) et conformité traceurs publicitaires (bandeau cookies CNIL à refus aussi simple que l'acceptation).",
+      "obligations": [
+        "Préciser la catégorie « Livraison de biens » et l'adresse de livraison si différente de l'adresse de facturation.",
+        "Afficher des CGV accessibles avant validation du panier avec délai de rétractation légal de 14 jours (art. L221-18) et modalités de retour.",
+        "Intégrer les garanties légales de conformité (2 ans) et des vices cachés dans les CGV destinées aux consommateurs.",
+        "Configurer un bandeau cookies conforme CNIL dès qu'un pixel publicitaire (Meta, Google Ads, TikTok) ou analytics non exempté est chargé.",
+        "Suivre les seuils de ventes à distance intracommunautaires (guichet unique OSS au-delà de 10 000 € HT annuels UE)."
+      ],
+      "pitfalls": [
+        "Calculer ses cotisations URSSAF sur le net versé par Stripe au lieu du montant brut payé par le client.",
+        "Pré-cocher des cases ou rendre le bouton « Refuser les cookies » moins visible que « Tout accepter ».",
+        "Omettre la médiation de la consommation B2C (art. L612-1), régulièrement contrôlée par la DGCCRF."
+      ],
+      "example": {
+        "scenario": "100 commandes à 45 € encaissées via Stripe EEA (4 500 € CA brut, micro-BIC achat/revente, franchise TVA)",
+        "grossRevenue": 4500,
+        "urssafEstimate": 558,
+        "netBeforeTax": 3849.5,
+        "note": "Inclut frais Stripe indicatifs (~92,50 € sur 100 tx) + URSSAF/CFP (~12,4 % calculés sur le CA brut encaissé)."
+      },
+      "faqs": [
+        {
+          "question": "Sur quel montant l'URSSAF est-elle calculée quand j'utilise Stripe ?",
+          "answer": "En micro-entreprise, vous devez déclarer le montant brut encaissé auprès du client final, sans déduire les commissions Stripe ou frais de port."
+        },
+        {
+          "question": "Quand un e-commerçant français doit-il facturer la TVA ?",
+          "answer": "Dès dépassement du seuil de franchise en base applicable à la vente de marchandises (vérifiez la Loi de Finances en vigueur) ou dès le 1er euro si vous renoncez volontairement à la franchise."
+        },
+        {
+          "question": "Un bouton « Tout refuser » est-il obligatoire sur le bandeau cookies ?",
+          "answer": "Selon les lignes directrices de la CNIL, refuser les traceurs doit être aussi simple que les accepter : un bouton « Tout refuser » au même niveau visuel est fortement recommandé pour éviter toute sanction."
+        }
+      ]
+    },
+    {
+      "slug": "coach-formateur",
+      "name": "Coach / formateur",
+      "headline": "Facturation formation, rétractation et audit site pour coach / formateur",
+      "metaDescription": "Checklist conformité pour coach et formateur indépendant : contenus numériques (art. L221-28), NDA / exonération TVA formation, CGV et mentions RGPD.",
+      "categoryId": "liberal_bnc_ssi",
+      "operationType": "services",
+      "summary": "Entre accompagnement B2B, coaching particulier B2C et vente de formations en ligne, les règles varient selon le statut du client. Le défaut de renonciation expresse au droit de rétractation expose au remboursement même après accès complet aux vidéos.",
+      "obligations": [
+        "Recueillir et horodater la renonciation expresse au droit de rétractation (art. L221-28 13°) avant de délivrer un contenu numérique non fourni sur support matériel.",
+        "Afficher clairement les prérequis, objectifs, durée, prix TTC/HT et coordonnées du médiateur B2C sur les pages de vente.",
+        "Mentionner le numéro de déclaration d'activité (NDA) uniquement si enregistré auprès de la DREETS, ainsi que la base légale de toute exonération TVA formation (art. 261-4-4° CGI).",
+        "Documenter les traitements RGPD (prise de rendez-vous, outils de visioconférence, CRM emailing, enregistrements audio/vidéo).",
+        "Éviter toute allégation de résultat garanti (santé, finances, emploi) susceptible de constituer une pratique commerciale trompeuse."
+      ],
+      "pitfalls": [
+        "Utiliser la mention d'exonération TVA « formation professionnelle » sans détenir d'attestation fiscale officielle.",
+        "Vendre des formations préenregistrées en ligne sans informer correctement le consommateur de la perte du droit de rétractation.",
+        "Oublier la mention « Outil / accompagnement non réglementé » lorsque le coaching côtoie des professions encadrées."
+      ],
+      "example": {
+        "scenario": "5 ventes de programme vidéo à 290 € via Stripe Checkout (1 450 € brut, BNC franchise TVA)",
+        "grossRevenue": 1450,
+        "urssafEstimate": 374.1,
+        "netBeforeTax": 1052.9,
+        "note": "Inclut estimation frais Stripe EEE (~23 € sur 5 tx) + URSSAF/CFP (~25,8 % sur CA brut)."
+      },
+      "faqs": [
+        {
+          "question": "Un formateur indépendant peut-il vendre une formation sans Qualiopi ?",
+          "answer": "Oui tant que la formation n'est pas financée par des fonds publics ou mutualisés (CPF, OPCO). Pour un achat sur fonds propres B2B ou B2C, Qualiopi n'est pas requis."
+        },
+        {
+          "question": "Comment sécuriser la vente de contenus numériques téléchargeables ?",
+          "answer": "Intégrez dans le tunnel d'achat une case non pré-cochée stipulant que le client demande l'exécution immédiate et renonce expressément à son délai de rétractation de 14 jours."
+        },
+        {
+          "question": "Un prestataire de paiement (Stripe, Merchant of Record) dispense-t-il de déclarer son CA à l'URSSAF ?",
+          "answer": "Non : même lorsqu'un Merchant of Record (comme Stripe Managed Payments ou historiquement Lemon Squeezy avant son arrêt annoncé le 31/03/2027) gère les taxes indirectes clients, vos revenus encaissés doivent toujours être déclarés en micro-entreprise selon les règles françaises."
+        }
+      ]
+    },
+    {
+      "slug": "redacteur-seo",
+      "name": "Rédacteur / SEO",
+      "headline": "Conformité facturation 2026 et transparence éditoriale pour rédacteur / SEO",
+      "metaDescription": "Mentions légales facture pour rédacteur web et consultant SEO : prestations BNC, droits de reproduction, contrats récurrents, transparence affiliation et LCEN.",
+      "categoryId": "liberal_bnc_ssi",
+      "operationType": "services",
+      "summary": "Les rédacteurs web et experts SEO facturent souvent au mot, à l'article ou par abonnement mensuel. Les factures récurrentes doivent rester strictement datées, numérotées en continu et adossées à des mentions légales propres sur leurs sites édités.",
+      "obligations": [
+        "Préciser le volume exact (nombre de contenus, URLs livrées, mois de prestation) et la catégorie « Prestation de services ».",
+        "Mentionner explicitement la franchise de TVA (art. 293 B CGI) ou le taux applicable et le numéro de TVA intracommunautaire.",
+        "Appliquer les mentions B2B obligatoires (SIREN client, pénalités de retard, indemnité forfaitaire de 40 €).",
+        "Afficher les mentions légales LCEN et informer clairement le lecteur en cas de liens d'affiliation ou d'articles sponsorisés.",
+        "Vérifier l'origine des données et éviter le contenu dupliqué ou non vérifié sur vos sites niches."
+      ],
+      "pitfalls": [
+        "Éditer un site média affilié en France sans nommer l'hébergeur ni fournir de contact éditeur dans les mentions légales.",
+        "Dissimuler un partenariat rémunéré ou un lien affilié (risque pratique commerciale trompeuse).",
+        "Laisser des numéros de facture sauter lors de l'automatisation mensuelle d'abonnements."
+      ],
+      "example": {
+        "scenario": "Forfait mensuel rédaction + maillage interne pour 3 clients PME (3 × 950 € = 2 850 €, BNC sans ACRE)",
+        "grossRevenue": 2850,
+        "urssafEstimate": 735.3,
+        "netBeforeTax": 2114.7,
+        "note": "Inclut estimation indicative cotisations sociales (25,6 %) + CFP (0,2 %) ; hors CFE et IR."
+      },
+      "faqs": [
+        {
+          "question": "Un rédacteur web doit-il faire signer un contrat en plus du devis ?",
+          "answer": "Pour des prestations récurrentes ou impliquant des délais stricts et une cession de droits éditoriaux, un contrat cadre signé complète utilement le devis en précisant la propriété des textes après paiement intégral."
+        },
+        {
+          "question": "Faut-il afficher un bandeau cookies sur un blog d'affiliation sans pub ?",
+          "answer": "Si aucun cookie tiers de suivi ou régie publicitaire n'est déposé, une exemption est possible sous conditions CNIL. Dès qu'un script de tracking affilié ou publicitaire dépose un traceur, le consentement préalable devient requis."
+        },
+        {
+          "question": "Comment prouver la conformité des pages générées pour des clients ?",
+          "answer": "Vous pouvez exécuter la CLI ConformKit FR (`npm run audit:sample` ou `--site`) dans votre pipeline local afin de produire un rapport Markdown daté avant livraison."
+        }
+      ]
+    }
+  ]
+}

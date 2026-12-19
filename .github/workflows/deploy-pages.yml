@@ -1,0 +1,90 @@
+name: Deploy GitHub Pages (Fallback)
+
+# Déploiement de repli manuel uniquement (0 € sur dépôt public).
+# Primaire recommandé : Cloudflare Pages (*.pages.dev), qui applique nativement public/_headers.
+# IMPORTANT : GitHub Pages n'applique PAS public/_headers (CSP et en-têtes HTTP non imposés en fallback)
+# et ses CGU limitent l'hébergement d'une activité commerciale transactionnelle directe.
+on:
+  workflow_dispatch:
+    inputs:
+      site_url:
+        description: "URL de base optionnelle pour canonical/sitemap (vide = variable SITE_URL du dépôt ou https://<owner>.github.io/<repo>)"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # Runners Linux standards gratuits sur dépôt public GitHub
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          # Node 22.x (>= 22.18.0 requis pour le strip TypeScript natif de node --test)
+          node-version: '22'
+          cache: npm
+
+      - name: Configure GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate legal rules freshness & schema
+        run: npm run validate
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Unit tests (node:test)
+        run: npm test
+
+      - name: Build static site & pSEO pages
+        env:
+          INPUT_SITE_URL: ${{ inputs.site_url }}
+          REPO_SITE_URL: ${{ vars.SITE_URL }}
+          PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          if [ -n "$INPUT_SITE_URL" ]; then
+            RESOLVED_SITE_URL="$INPUT_SITE_URL"
+          elif [ -n "$REPO_SITE_URL" ]; then
+            RESOLVED_SITE_URL="$REPO_SITE_URL"
+          elif [ -n "$PAGES_BASE_URL" ]; then
+            RESOLVED_SITE_URL="$PAGES_BASE_URL"
+          else
+            RESOLVED_SITE_URL="https://conformkit-fr.pages.dev"
+          fi
+          echo "SITE_URL=${RESOLVED_SITE_URL%/}"
+          SITE_URL="${RESOLVED_SITE_URL%/}" npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

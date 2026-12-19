@@ -1,0 +1,220 @@
+{
+  "version": "2026.12.1",
+  "lastVerifiedDate": "2026-12-19",
+  "maxAgeDays": 90,
+  "legalDisclaimer": "Outil technique d'aide à la vérification — ne constitue pas un conseil juridique ou fiscal (Loi du 31/12/1971). Vérifiez toujours les textes en vigueur sur Légifrance et impots.gouv.fr.",
+  "privacyStatement": "100 % local dans votre navigateur — aucune donnée envoyée.",
+  "invoiceRules": [
+    {
+      "id": "INV-NUM-001",
+      "category": "identification",
+      "severity": "error",
+      "weight": 8,
+      "title": "Numéro de facture séquentiel",
+      "description": "La facture doit comporter un numéro unique fondé sur une séquence chronologique continue sans rupture.",
+      "citation": "CGI art. 242 nonies A, I-1° ; Code de commerce art. L441-9",
+      "officialUrl": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046287074"
+    },
+    {
+      "id": "INV-DATE-001",
+      "category": "identification",
+      "severity": "error",
+      "weight": 6,
+      "title": "Date d'émission et date d'échéance",
+      "description": "La date d'émission est obligatoire ainsi que la date de règlement ou les délais de paiement applicables.",
+      "citation": "Code de commerce art. L441-9, I ; CGI art. 242 nonies A, I-2°",
+      "officialUrl": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044139134"
+    },
+    {
+      "id": "INV-SEL-001",
+      "category": "vendeur",
+      "severity": "error",
+      "weight": 10,
+      "title": "Identité complète du vendeur (SIREN/SIRET)",
+      "description": "Nom ou raison sociale, adresse du siège et numéro SIREN (9 chiffres) ou SIRET (14 chiffres) du vendeur.",
+      "citation": "Code de commerce art. L441-9 et R123-237 ; Décret n°2022-1299",
+      "officialUrl": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046394127"
+    },
+    {
+      "id": "INV-BUY-001",
+      "category": "acheteur",
+      "severity": "error",
+      "weight": 8,
+      "title": "Identité et adresse de facturation de l'acheteur",
+      "description": "Dénomination et adresse complète de l'acheteur. En B2B français, le SIREN client est requis par la réforme e-invoicing.",
+      "citation": "Code de commerce art. L441-9 ; Décret n°2022-1299 du 7 octobre 2022",
+      "officialUrl": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046394127"
+    },
+    {
+      "id": "INV-2026-001",
+      "category": "reforme-2026",
+      "severity": "warning",
+      "weight": 6,
+      "title": "Adresse de livraison différente (mention 2026)",
+      "description": "Si l'adresse de livraison diffère de l'adresse de facturation, elle doit figurer distinctement sur la facture.",
+      "citation": "Décret n°2022-1299 art. 1er (codifié à l'art. 242 nonies A CGI)",
+      "officialUrl": "https://www.impots.gouv.fr/professionnel/je-passe-la-facturation-electronique"
+    },
+    {
+      "id": "INV-2026-002",
+      "category": "reforme-2026",
+      "severity": "error",
+      "weight": 8,
+      "title": "Catégorie d'opération (biens / services / mixte)",
+      "description": "La réforme de facturation électronique impose d'indiquer si l'opération porte sur des livraisons de biens, des prestations de services ou les deux.",
+      "citation": "Décret n°2022-1299 ; CGI art. 242 nonies A",
+      "officialUrl": "https://www.impots.gouv.fr/professionnel/je-passe-la-facturation-electronique"
+    },
+    {
+      "id": "INV-TVA-001",
+      "category": "fiscalite",
+      "severity": "error",
+      "weight": 10,
+      "title": "Régime TVA et mention obligatoire art. 293 B CGI",
+      "description": "Si le vendeur n'est pas assujetti à la TVA (franchise en base), la mention exacte « TVA non applicable, art. 293 B du CGI » est obligatoire ; sinon taux, montant TVA et numéro TVA intracommunautaire.",
+      "citation": "CGI art. 293 B et art. 242 nonies A",
+      "officialUrl": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048844618"
+    },
+    {
+      "id": "INV-PAY-001",
+      "category": "paiement",
+      "severity": "error",
+      "weight": 8,
+      "title": "Pénalités de retard et indemnité forfaitaire B2B (40 €)",
+      "description": "En B2B, toute facture doit mentionner le taux des pénalités de retard exigibles sans rappel ainsi que l'indemnité forfaitaire pour frais de recouvrement de 40 €.",
+      "citation": "Code de commerce art. L441-9, I et art. D441-5",
+      "officialUrl": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000026486049"
+    },
+    {
+      "id": "INV-LINES-001",
+      "category": "lignes",
+      "severity": "error",
+      "weight": 10,
+      "title": "Désignation détaillée et calcul arithmétique exact",
+      "description": "Chaque ligne doit préciser la dénomination, quantité, prix unitaire HT, taux de TVA applicable et total HT/TTC cohérents.",
+      "citation": "CGI art. 242 nonies A, I-7° à 10°",
+      "officialUrl": "https://www.service-public.fr/professionnels-entreprises/vosdroits/F31808"
+    }
+  ],
+  "siteRules": [
+    {
+      "id": "SITE-LCEN-001",
+      "category": "lcen",
+      "title": "Mentions légales éditeur (LCEN)",
+      "citation": "Loi n°2004-575 (LCEN) art. 1-1 (ex-art. 6 III-1, loi SREN n°2024-449)",
+      "officialUrl": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049604586"
+    },
+    {
+      "id": "SITE-LCEN-002",
+      "category": "lcen",
+      "title": "Coordonnées complètes de l'hébergeur",
+      "citation": "Loi n°2004-575 (LCEN) art. 1-1 (ex-art. 6 III-1-2°)",
+      "officialUrl": "https://www.service-public.fr/professionnels-entreprises/vosdroits/F31228"
+    },
+    {
+      "id": "SITE-RGPD-001",
+      "category": "rgpd",
+      "title": "Information des personnes et finalités (RGPD art. 13)",
+      "citation": "Règlement (UE) 2016/679 (RGPD) art. 13 et 14",
+      "officialUrl": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3#Article13"
+    },
+    {
+      "id": "SITE-CNIL-001",
+      "category": "cookies",
+      "title": "Gestion des traceurs / bandeau cookies CNIL",
+      "citation": "Loi Informatique et Libertés art. 82 ; Lignes directrices CNIL",
+      "officialUrl": "https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/que-dit-la-loi"
+    },
+    {
+      "id": "SITE-CGV-001",
+      "category": "cgv",
+      "title": "CGV / rétractation numérique / médiation B2C",
+      "citation": "Code de la consommation art. L221-18, L221-28 et L612-1",
+      "officialUrl": "https://www.service-public.fr/particuliers/vosdroits/F22486"
+    }
+  ],
+  "urssafPresets": {
+    "noteFiscale": "Taux et seuils indicatifs à vérifier impérativement selon la Loi de Finances en vigueur et votre situation exacte sur urssaf.fr et impots.gouv.fr.",
+    "lastVerifiedSource": "https://www.autoentrepreneur.urssaf.fr/portail/accueil/sinformer-sur-le-statut/les-cotisations-sociales.html",
+    "activities": [
+      {
+        "id": "vente_bic",
+        "label": "Achat / revente de marchandises (BIC)",
+        "socialRate": 0.123,
+        "acreRate": 0.062,
+        "vflRate": 0.01,
+        "cfpRate": 0.001,
+        "tvaThreshold": 85000,
+        "tvaThresholdEnhanced": 93500,
+        "caMaxThreshold": 203100,
+        "cfeEstimateMin": 240,
+        "cfeEstimateMax": 600
+      },
+      {
+        "id": "service_bic",
+        "label": "Prestations de services commerciales / artisanales (BIC)",
+        "socialRate": 0.212,
+        "acreRate": 0.106,
+        "vflRate": 0.017,
+        "cfpRate": 0.003,
+        "tvaThreshold": 37500,
+        "tvaThresholdEnhanced": 41250,
+        "caMaxThreshold": 83600,
+        "cfeEstimateMin": 240,
+        "cfeEstimateMax": 750
+      },
+      {
+        "id": "liberal_bnc_ssi",
+        "label": "Prestations libérales / conseil (BNC hors CIPAV)",
+        "socialRate": 0.256,
+        "acreRate": 0.128,
+        "vflRate": 0.022,
+        "cfpRate": 0.002,
+        "tvaThreshold": 37500,
+        "tvaThresholdEnhanced": 41250,
+        "caMaxThreshold": 83600,
+        "cfeEstimateMin": 240,
+        "cfeEstimateMax": 850
+      },
+      {
+        "id": "liberal_bnc_cipav",
+        "label": "Professions libérales réglementées (CIPAV)",
+        "socialRate": 0.232,
+        "acreRate": 0.116,
+        "vflRate": 0.022,
+        "cfpRate": 0.002,
+        "tvaThreshold": 37500,
+        "tvaThresholdEnhanced": 41250,
+        "caMaxThreshold": 83600,
+        "cfeEstimateMin": 240,
+        "cfeEstimateMax": 900
+      }
+    ],
+    "paymentProcessors": {
+      "stripe_eea": {
+        "label": "Stripe Checkout / Payment Links — EEE standard (1,5 % + 0,25 €)",
+        "percentRate": 0.015,
+        "fixedFeeEur": 0.25,
+        "note": "0 €/mois fixe. Principal canal recommandé pour un lancement France en franchise de TVA (cartes particuliers EEE standard)."
+      },
+      "stripe_commercial": {
+        "label": "Stripe carte pro / hors EEE indicatif (2,9 % + 0,25 € — dépend du pays d'émission)",
+        "percentRate": 0.029,
+        "fixedFeeEur": 0.25,
+        "note": "0 €/mois fixe. Taux indicatif prudent : la grille Stripe France publiée distingue EEE premium/commercial (2,8 % + 0,25 €), UK (2,5 % + 0,25 €) et hors EEE/UK (3,15 % + 0,25 €), +2 % si conversion devise."
+      },
+      "mor_percent": {
+        "label": "MoR sans abonnement fixe (type Paddle / Polar / Stripe Managed Payments — 5,0 % + 0,50 € indicatif)",
+        "percentRate": 0.05,
+        "fixedFeeEur": 0.5,
+        "note": "0 €/mois fixe sur l'offre d'entrée. Grille et éligibilité France/micro-entreprise à vérifier avant usage (frais de change/retrait/cartes internationales éventuels en sus). Lemon Squeezy a fermé les inscriptions le 16/11/2026 (arrêt 31/03/2027)."
+      },
+      "none": {
+        "label": "Virement SEPA direct sur facture B2B (0 € frais processeur)",
+        "percentRate": 0,
+        "fixedFeeEur": 0,
+        "note": "0 €/mois fixe et 0 € de commission processeur (hors éventuels frais bancaires du compte professionnel). Idéal pour l'Audit Express 149 € B2B."
+      }
+    }
+  }
+}
